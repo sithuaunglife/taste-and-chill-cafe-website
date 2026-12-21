@@ -1,30 +1,36 @@
-This is an opinionated [Next.js starter kit](https://nextjs.org) originally bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app) and extended with pnpm and shadcn/ui presets for a faster, consistent development experience.
+# Taste & Chill Cafe
 
-## Getting Started
+A modern, responsive website concept for Taste & Chill Cafe, designed to bring the café's physical atmosphere, visual identity, and customer experience into the digital space.
 
-First, run the development server:
+## Overview
 
-```bash
-pnpm dev
-```
+This project explores how Taste & Chill Cafe can establish its digital presence through a thoughtfully designed website.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The design direction takes inspiration from the café's existing interior decorations, branding, menu, and overall atmosphere.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This is an independent concept project created to demonstrate frontend development skills and explore potential opportunities for collaboration.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Roboto](https://fonts.google.com/specimen/Roboto), for consistent, high-performance typography.
+## Goals
 
-## Learn More
+- Translate the café's physical identity into a digital experience.
+- Create an intuitive and visually engaging user interface.
+- Deliver a responsive experience across desktop, tablet, and mobile devices.
+- Build a maintainable and scalable frontend architecture.
+- Leave room for future features based on business requirements.
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Status
 
-## Deploy on Vercel
+🚧 In Development
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is currently an independent website concept and is not an officially commissioned or affiliated product.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+All rights reserved unless otherwise specified.
